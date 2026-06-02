@@ -1,0 +1,45 @@
+---
+title: "Tan Yee Tern"
+---
+
+# Tan Yee Tern
+
+I am an undergraduate physics student at the University of Malaya, with interests in computational astrophysics, active galactic nuclei, radio astronomy, and scientific computing.
+
+My current academic direction focuses on using computational and statistical methods to study astrophysical systems, especially active galactic nuclei and observational selection effects.
+
+## Research Interests
+
+- Computational astrophysics
+- Active galactic nuclei and black holes
+- Radio astronomy and relativistic jets
+- Particle physics and fundamental interactions
+- Scientific computing and data analysis
+- Machine learning applications in physics
+
+## Current Project
+
+### Testing AGN Unification with Monte Carlo Simulation
+
+I am developing a computational project that explores how viewing angle, torus geometry, intrinsic luminosity, redshift, relativistic jet motion, Doppler boosting, and flux-limited selection effects influence observed AGN classifications.
+
+This project is part of my preparation for research in computational astrophysics and astronomical data analysis.
+
+## Selected Skills
+
+- Python
+- NumPy, Matplotlib, Pandas, SciPy
+- Astropy
+- LaTeX
+- Git and GitHub
+- Basic Linux / WSL
+- Scientific writing and data visualization
+
+## Selected Academic Interests
+
+I am particularly interested in how physical models, simulations, and observational data can be combined to understand compact astrophysical objects and high-energy phenomena.
+
+## Contact
+
+Email: yeeterntan@gmail.com  
+GitHub: [@yeetern](https://github.com/yeetern)
